@@ -88,4 +88,4 @@ Caso basado en el video [*Pensar como un Analista de Datos*](https://www.youtube
 ---
 
 **Juan Pablo Quintero** — Financial Engineer · Data Analyst
-[Portafolio](https://juancho-00.github.io) · [LinkedIn](https://www.linkedin.com/in/juan-quintero-354a09289) · [GitHub](https://github.com/Juancho-00)
+[Portafolio](https://juancho-00.github.io) · [LinkedIn](https://www.linkedin.com/in/juan-quintero-/) · [GitHub](https://github.com/Juancho-00)
